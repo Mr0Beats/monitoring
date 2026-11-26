@@ -1,0 +1,6 @@
+services:
+  status-app:
+    image: ${DOCKER_USERNAME}/status-page:${IMAGE_TAG}
+    ports:
+      - "3000:3000"
+    restart: always
